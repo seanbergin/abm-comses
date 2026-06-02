@@ -1,0 +1,47 @@
+,Species,habcode,processCode,average.shell.count,average.weight.kg.per.shell
+2,Charonia lampas postulata,10,1,4,0.507777778
+4,Cymbula miniata,10,2,3,0.074531088
+8,Cymbula oculus,10,2,8,0.045623477
+14,Haliotis midae,10,2,5,0.207325537
+15,Haliotis spadicea,10,2,15,0.057312964
+24,Oxystele sinensis,10,2,103,0.009230232
+27,Perna perna,10,2,12,0.044931705
+29,Plagusia chabrus,10,2,4,0.092596204
+33,Scutellastra argenvillei,10,2,3,0.059937563
+36,Scutellastra barbara,10,2,6,0.073488354
+38,Scutellastra cochlear,10,2,2,0.030066419
+41,Scutellastra costata,10,2,4,0.057454987
+44,Scutellastra longicosta,10,2,9,0.07687669
+51,Turbo sarmaticus,10,1,78,0.161041741
+11,Donax serra,11,2,13,0.040676249
+5,Cymbula miniata,12,2,2,0.074531088
+7,Cymbula oculus,12,2,12,0.045623477
+10,Dinoplax gigas,12,1,3,0.06350288
+13,Haliotis midae,12,2,3,0.207325537
+17,Haliotis spadicea,12,2,28,0.057312964
+22,Oxystele sinensis,12,2,5,0.009230232
+25,Perna perna,12,2,47,0.044931705
+35,Scutellastra argenvillei,12,2,1,0.059937563
+39,Scutellastra cochlear,12,2,4,0.030066419
+43,Scutellastra longicosta,12,2,4,0.07687669
+47,Scutellastra tabularis,12,1,5,0.1893458
+49,Striostrea margaritacea,12,1,5,0.100198481
+52,Turbo sarmaticus,12,1,81,0.161041741
+1,Burnupena cincta,13,2,2,0.04
+3,Charonia lampas postulata,13,1,3,0.507777778
+6,Cymbula miniata,13,2,4,0.074531088
+9,Cymbula oculus,13,2,31,0.045623477
+12,Haliotis midae,13,2,4,0.207325537
+16,Haliotis spadicea,13,2,22,0.057312964
+23,Oxystele sinensis,13,2,190,0.009230232
+26,Perna perna,13,2,54,0.044931705
+28,Pinctada capensis,13,2,3,0.245698031
+30,Plagusia chabrus,13,2,4,0.092596204
+34,Scutellastra argenvillei,13,2,5,0.059937563
+37,Scutellastra barbara,13,2,2,0.073488354
+40,Scutellastra cochlear,13,2,8,0.030066419
+42,Scutellastra granularis,13,2,26,0.005
+45,Scutellastra longicosta,13,2,12,0.07687669
+46,Scutellastra tabularis,13,1,8,0.1893458
+48,Striostrea margaritacea,13,1,4,0.100198481
+50,Turbo sarmaticus,13,1,42,0.161041741
